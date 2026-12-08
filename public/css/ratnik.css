@@ -307,7 +307,7 @@ h1,h2,h3,p {
 .product-picture img,.detail-image img {
     width:100%;
     height:100%;
-    object-fit:cover
+    object-fit:cover;
 }
 .picture-placeholder {
     font:700 100px Oswald;
@@ -441,7 +441,6 @@ h1,h2,h3,p {
     padding:10px 0 55px
 }
 .detail-image {
-    height:440px;
     background:#daddd1;
     display:grid;
     place-items:center;

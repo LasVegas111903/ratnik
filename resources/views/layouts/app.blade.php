@@ -35,9 +35,6 @@
 					<a href="{{ route('catalog.index') }}">
 						Каталог
 					</a>
-					<a href="{{ route('catalog.index') }}#categories">
-						Категории
-					</a>
 				</nav>
 				<div class="head-actions">
 					<a href="{{ route('cart.index') }}">
